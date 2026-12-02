@@ -146,4 +146,4 @@ Do not commit sync tokens or OpenClaw runtime state. See [SECURITY.md](SECURITY.
 
 ## License
 
-MIT © Ben Kalsky / [Digitizer](https://digitizer.co.il).
+MIT © Ben Kalsky / [Digitizer](https://www.digitizer.studio).
